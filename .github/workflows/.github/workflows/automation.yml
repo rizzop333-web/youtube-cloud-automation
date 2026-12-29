@@ -1,0 +1,19 @@
+
+name: YouTube Cloud Automation
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cloud-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check Cloud Runner
+        run: |
+          echo "YouTube Cloud Automation Started"
+          echo "Cloud Runner is Working"
+          date -u
